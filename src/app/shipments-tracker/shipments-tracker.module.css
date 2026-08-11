@@ -1,0 +1,184 @@
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.shipments-tracker-container {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  height: 100%;
+}
+.row-layout {
+  display: flex;
+}
+.shipments-main-row {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.shipments-content-col {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  max-width: 1400px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.shipments-header {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  flex-shrink: 0;
+}
+.shipments-header-text {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 320px;
+  flex-grow: 1;
+}
+.shipments-header-actions {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 16px;
+  min-height: 16px;
+  flex-shrink: 0;
+}
+.shipments-kanban-row {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 16px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.kanban-column-pending {
+  background-color: var(--ig-surface-200);
+  border-color: var(--ig-surface-100);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  overflow: hidden;
+  position: relative;
+  min-width: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.pending-title-row {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  padding: 16px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.pending-cards-col {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  overflow: auto;
+  position: relative;
+  padding: 16px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.pending-card-1 {
+  min-width: 240px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.pending-cc-1 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.pending-details-1 {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  align-self: stretch;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.pending-title-text {
+  color: var(--ig-surface-200-contrast);
+  height: max-content;
+  min-width: min-content;
+}
+.pending-count-badge {
+  --ig-size: var(--ig-size-small);
+}
+.pending-count-badge_1::part(base) {
+  color: var(--ig-surface-600-contrast);
+  background-color: var(--ig-surface-600);
+}
+.pending-count-badge_2::part(base) {
+  color: var(--ig-surface-600-contrast);
+  background-color: var(--ig-surface-600);
+}
+.pending-count-badge_3::part(base) {
+  color: var(--ig-surface-600-contrast);
+  background-color: var(--ig-surface-600);
+}
+.pending-count-badge_4::part(base) {
+  color: var(--ig-surface-600-contrast);
+  background-color: var(--ig-surface-600);
+}
+.add-shipment-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.new-pending-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.pending-badge-1 {
+  width: max-content;
+  height: max-content;
+}
